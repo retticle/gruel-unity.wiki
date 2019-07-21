@@ -1,1 +1,3 @@
-# Actor 0.1
+# Actor
+
+Actor is still highly experimental and not recommended for use yet.
