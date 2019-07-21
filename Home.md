@@ -25,11 +25,11 @@ Version formatting: `MAJOR.MINOR.PATCH`
 
 # What does Gruel contain?
 ## Actor
-Documentation: [Link](/Actor)
+Documentation: [Link](Actor)
 Description: Not reccomended for use yet.
 
 ## Audio
-Documentation: [Link](/Audio)
+Documentation: [Link](Audio)
 
 ## Camera
 _To be written._
