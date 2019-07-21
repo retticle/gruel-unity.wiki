@@ -32,7 +32,15 @@ Description: Not recommended for use yet.
 Documentation: [Link](Audio)
 
 ## Camera
-_To be written._
+### [CameraController](CameraController)
+
+### Camera traits
+* [CameraAspectUtility](CameraTrait_CameraAspectUtility)
+* [CameraAttachables](CameraTrait_CameraAttachables)
+* [CameraOrthographicScalar](CameraTrait_CameraOrthographicScalar)
+* [CameraPanner](CameraTrait_CameraPanner)
+* [CameraShake](CameraTrait_CameraShake)
+* [CameraTracker](CameraTrait_CameraTracker)
 
 ## CoroutineSystem
 _To be written._
