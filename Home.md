@@ -25,8 +25,8 @@ Version formatting: `MAJOR.MINOR.PATCH`
 
 # What does Gruel contain?
 ## Actor
-Documentation: [Link](Actor)
-Description: Not reccomended for use yet.
+Documentation: [Link](Actor)  
+Description: Not recommended for use yet.
 
 ## Audio
 Documentation: [Link](Audio)
@@ -50,7 +50,9 @@ _To be written._
 _To be written._
 
 ## StateMachine
-_To be written._
+Documentation: [Link](StateMachine)
+
+A simple, flexible state machine.
 
 ## TimeDilation
 _To be written._
