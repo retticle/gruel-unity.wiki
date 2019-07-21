@@ -37,7 +37,7 @@ SfxData is a scriptable object for storing data related to how a specific sound 
 
 When telling the AudioController to play a sound effect, an SfxData file must be passed in.
 
-![SfxData inspector screenshot](images/audio_sfxdata_inspector.png)
+![SfxData inspector screenshot](0.1/images/audio_sfxdata_inspector.png)
 
 # MusicData
 Type: ScriptableObject
@@ -46,4 +46,4 @@ MusicData is a scriptable object for storing data related to how a music file sh
 
 When telling the AudioController to play a sound effect, a MusicData file must be passed in.
 
-![MusicData inspector screenshot](images/audio_musicdata_inspector.png)
+![MusicData inspector screenshot](0.1/images/audio_musicdata_inspector.png)
