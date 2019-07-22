@@ -1,4 +1,3 @@
-# CameraShake
 Type: Component  
 
 ![CameraShake inspector screenshot](0.1/images/camera/cameratrait_camerashake_inspector.png)

@@ -21,25 +21,25 @@ Drag a reference to the AudioMixerGroup assets that you would like to use to bot
 The AudioController system must be manually initialized by calling it's `Init()` method.
 
 ## Sfx API
-### Properties:
-* SfxEnabled
-* MaxSfxSources
-* SfxAudioMixerGroup
+* Properties:
+  * SfxEnabled
+  * MaxSfxSources
+  * SfxAudioMixerGroup
 
-### Public Methods:
-* int PlaySfx(SfxData sfxData, float delay = 0.0f)
-* StopSfx(int audioSourceId)
-* bool IsSfxPlaying(int audioSourceId)
+* Methods:
+  * int PlaySfx(SfxData sfxData, float delay = 0.0f)
+  * StopSfx(int audioSourceId)
+  * bool IsSfxPlaying(int audioSourceId)
 
 ## Music API
-### Properties:
-* MusicEnabled
-* MusicAudioMixerGroup
-* MusicFadeDuration
+* Properties:
+  * MusicEnabled
+  * MusicAudioMixerGroup
+  * MusicFadeDuration
 
-### Public Methods:
-* PlayMusic(MusicData musicData)
-* StopMusic()
+* Methods:
+  * PlayMusic(MusicData musicData)
+  * StopMusic()
 
 ## Playing sound effects
 

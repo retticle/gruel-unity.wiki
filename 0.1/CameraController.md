@@ -1,9 +1,8 @@
-# AudioController
 Type: Component
 
 ![CameraController inspector screenshot](0.1/images/camera/cameracontroller_inspector.png)
 
-## API
+# API
 * Properties:
   * `CameraController` Instance
   * `float` OrthoSize
@@ -16,7 +15,7 @@ Type: Component
   * `T` GetTrait<`T`>()
   * `bool` TryGetTrait<`T`>(out `T` outTrait)
 
-## Camera Traits
+# Camera Traits
 Camera traits are small components designed manage different things related to the camera.
 
 Gruel's built in camera traits include:
