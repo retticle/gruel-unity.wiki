@@ -29,12 +29,21 @@ Documentation: [Link](Actor)
 Description: Not recommended for use yet.
 
 ## Audio
-Documentation: [Link](Audio)
+Documentation: [Link](Audio)  
+A simple 2D audio system that can manage both sound effects and music.
+
+Features:
+* Reusable `SfxData` and `MusicData` data files so specific settings only have to be set once per effect / song.
+* Mute SFX / Music.
+* Randomize Sfx audio / pitch within ranges.
+* Lerp Sfx volume / pitch within ranges.
+* Looping Sfx.
 
 ## Camera
 ### [CameraController](CameraController)
+Gruel's `CameraController` component has a simple trait system that allows easily accessing different camera traits to add / change camera behaviours like letterboxing or applying camera shake.
 
-### Camera traits
+### Included Camera traits:
 * [CameraAspectUtility](CameraTrait_CameraAspectUtility)
 * [CameraAttachables](CameraTrait_CameraAttachables)
 * [CameraOrthographicScalar](CameraTrait_CameraOrthographicScalar)
@@ -46,7 +55,10 @@ Documentation: [Link](Audio)
 _To be written._
 
 ## Flipbook
-_To be written._
+Documentation: [Link](Flipbook)  
+A simple Flipbook system that can play a series of frames at a set frame rate.
+
+Using Flipbooks means that Unity animations and controllers don't need to be created for simple one off sprite animations. Simply create a `FlipbookData` file, add the frames you want, the FPS, and material, and play it using a flipbook player like `SpriteFlipbook` on a `SpriteRenderer`.
 
 ## FlowMachine
 _To be written._
