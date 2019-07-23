@@ -1,8 +1,6 @@
 # CoroutineRunner
 **Type:** `Component`  
-**Description:** CoroutineRunner is a singleton component that manages running coroutines.
-
-CoroutineRunner can be used in situations where coroutines can't normally be started, like from classes that do not inherit from `MonoBehaviour`.
+**Description:** CoroutineRunner is a singleton component that manages running coroutines. It can be used in situations where coroutines can't normally be started, like from classes that do not inherit from `MonoBehaviour`.
 
 Coroutines can be started two different ways.
 ## 1. The traditional way

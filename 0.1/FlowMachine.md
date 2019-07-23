@@ -1,7 +1,7 @@
 # FlowMachine
 **Description:** A FlowMachine is kind of like a state machine, except it "flows" through each state in a linear order. Each FlowMachine will have a series of Flows (kind of like a state), after a flow is finished the FlowMachine will move on to the next, checking if it should run, or skip to the next one.
 
-## **Creating a FlowMachine
+## **Creating a FlowMachine**
 To create a new instance of FlowMachine use the standard construction syntax, passing in a name for it. This name is used for debugging/logging purposes only.
 ``` C#
 _flowMachine = new FlowMachine("Game");

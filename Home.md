@@ -24,6 +24,30 @@ For now Gruel's development and versioning is based around what I need for my cu
 * `PATCH` releases should always be safe.
 
 # What does Gruel contain?
+* [Actor](Actor)
+* [Audio](Audio)
+* [Camera](#camera)
+  * [CameraController](#cameracontroller)
+    * [CameraAspectUtility](#included-camera-traits)
+    * [CameraAttachables](#included-camera-traits)
+    * [CameraOrthographicScalar](#included-camera-traits)
+    * [CameraPanner](#included-camera-traits)
+    * [CameraShake](#included-camera-traits)
+    * [CameraTracker](#included-camera-traits)
+* CoroutineSystem
+  * [CoroutineRunner](#coroutinerunner)
+  * [ManagedCoroutine](#managedcoroutine)
+* [Flipbooks](#flipbook)
+  * [SpriteFlipbook](#flipbook)
+  * [ImageFlipbook](#flipbook)
+  * [SpriteFlipbookData](#flipbook)
+* [FlowMachine](#flowmachine)
+* [Localization](#localization)
+* [ObjectPool](#objectpool)
+* [StateMachine](#statemachine)
+* [Widget](#widget)
+* [VariableObjects](#variableobjects)
+
 ## **Actor**
 **Documentation:** [Link](Actor)  
 Not recommended for use yet.
@@ -40,7 +64,7 @@ A simple 2D audio system that can manage both sound effects and music.
 * Looping Sfx.
 
 ## **Camera**
-### [CameraController](CameraController)
+### CameraController
 The `CameraController` component has a simple trait system that allows easily accessing different camera traits to add / change camera behaviours like letterboxing or applying camera shake.
 
 ### Included Camera traits:
@@ -53,10 +77,15 @@ The `CameraController` component has a simple trait system that allows easily ac
 
 ## **CoroutineRunner**
 **Documentation:** [Link](CoroutineRunner)  
+CoroutineRunner is a singleton component that manages running coroutines. It can be used in situations where coroutines can't normally be started, like from classes that do not inherit from `MonoBehaviour`.
 
 **Features:**
 * Start coroutines from anywhere, even classes that don't inherit from `MonoBehaviour`.
 * Offers a coroutine wrapper called `ManagedCoroutine` that offers some convenience properties / methods.
+
+## **ManagedCoroutine**
+**Documentation:** [Link](CoroutineRunner)  
+ManagedCoroutine is a small coroutine wrapper that offers some convenience properties and methods.
 
 ## **Flipbook**
 **Documentation:** [Link](Flipbook)  
