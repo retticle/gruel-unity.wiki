@@ -66,6 +66,8 @@ Using Flipbooks means that Unity animations and controllers don't need to be cre
 
 ## **FlowMachine**
 _To be written._
+**Documentation:** [Link](FlowMachine)  
+A FlowMachine is kind of like a state machine, except it "flows" through each state in a linear order. Each FlowMachine will have a series of flows (kind of like a state), after a flow is finished the FlowMachine will move on to the next, checking if it should run, or skip to the next one.
 
 ## **Localization**
 _To be written._
