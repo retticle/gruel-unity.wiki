@@ -7,41 +7,41 @@
   \_____| |_|  \_\  \____/  |______| |______|
 ```
 
-# What is Gruel?
-Gruel is:
+# About
+**Gruel is:**
 * A collection of resources and systems needed for building games in Unity.
 * Highly experimental (for now).
 * Built to be easily added as a submodule into Unity projects.
 
 For now Gruel's development and versioning is based around what I need for my current projects, and when they are completed. As such it may be lacking obvious features you would want for a different project, but I didn't have a need for in mine.
 
-# Version
-Current version: 0.1.0
-Version formatting: `MAJOR.MINOR.PATCH`
+## **Version**
+**Current version:** `0.1.0`  
+**Version formatting:** `MAJOR.MINOR.PATCH`
 
 * Each release of Gruel will be branched off of master, and the `MINOR` version number will be incremented.
 * Breaking changes should only come with each `MINOR` increment.
 * `PATCH` releases should always be safe.
 
 # What does Gruel contain?
-## Actor
-Documentation: [Link](Actor)  
-Description: Not recommended for use yet.
+## **Actor**
+**Documentation:** [Link](Actor)  
+Not recommended for use yet.
 
-## Audio
-Documentation: [Link](Audio)  
+## **Audio**
+**Documentation:** [Link](Audio)  
 A simple 2D audio system that can manage both sound effects and music.
 
-Features:
+**Features:**
 * Reusable `SfxData` and `MusicData` data files so specific settings only have to be set once per effect / song.
 * Mute SFX / Music.
 * Randomize Sfx audio / pitch within ranges.
 * Lerp Sfx volume / pitch within ranges.
 * Looping Sfx.
 
-## Camera
+## **Camera**
 ### [CameraController](CameraController)
-Gruel's `CameraController` component has a simple trait system that allows easily accessing different camera traits to add / change camera behaviours like letterboxing or applying camera shake.
+The `CameraController` component has a simple trait system that allows easily accessing different camera traits to add / change camera behaviours like letterboxing or applying camera shake.
 
 ### Included Camera traits:
 * [CameraAspectUtility](CameraTrait_CameraAspectUtility)
@@ -51,34 +51,34 @@ Gruel's `CameraController` component has a simple trait system that allows easil
 * [CameraShake](CameraTrait_CameraShake)
 * [CameraTracker](CameraTrait_CameraTracker)
 
-## CoroutineSystem
+## **CoroutineSystem**
 _To be written._
 
-## Flipbook
-Documentation: [Link](Flipbook)  
+## **Flipbook**
+**Documentation:** [Link](Flipbook)  
 A simple Flipbook system that can play a series of frames at a set frame rate.
 
 Using Flipbooks means that Unity animations and controllers don't need to be created for simple one off sprite animations. Simply create a `FlipbookData` file, add the frames you want, the FPS, and material, and play it using a flipbook player like `SpriteFlipbook` on a `SpriteRenderer`.
 
-## FlowMachine
+## **FlowMachine**
 _To be written._
 
-## Localization
+## **Localization**
 _To be written._
 
-## ObjectPool
+## **ObjectPool**
 _To be written._
 
-## StateMachine
-Documentation: [Link](StateMachine)
+## **StateMachine**
+**Documentation:** [Link](StateMachine)
 
 A simple, flexible state machine.
 
-## TimeDilation
+## **TimeDilation**
 _To be written._
 
-## Widget
+## **Widget**
 _To be written._
 
-## VariableObjects
+## **VariableObjects**
 _To be written._

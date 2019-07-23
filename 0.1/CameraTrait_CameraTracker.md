@@ -1,13 +1,12 @@
-Type: Component  
+**Type:** `Component`  
+**Description:** This camera trait provides an API to track a specified transform.  
 
 ![CameraTracker inspector screenshot](0.1/images/camera/cameratrait_cameratracker_inspector.png)
 
-This camera trait provides an API to track a specified transform.
-
 # API
-* Properties:
+* **Properties:**
   * `Vector3` Offset
 
-* Methods:
+* **Methods:**
   * Track(`Transform` transformToTrack, `Vector3` offset)
   * StopTracking()

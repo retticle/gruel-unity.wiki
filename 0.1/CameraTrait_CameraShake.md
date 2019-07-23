@@ -1,26 +1,24 @@
-Type: Component  
-
-![CameraShake inspector screenshot](0.1/images/camera/cameratrait_camerashake_inspector.png)
-
-This camera trait allows shaking the camera on an offset using `CameraShakeData` assets.
+**Type:** `Component`  
+**Description:** This camera trait allows shaking the camera on an offset using `CameraShakeData` assets.
 
 CameraShake works by randomly generating an AnimationCurve based on the settings in the `CameraShakeData` passed in. Information for what each setting does can be found in the CameraShakeData section.
 
+![CameraShake inspector screenshot](0.1/images/camera/cameratrait_camerashake_inspector.png)
+
 # API
-* Methods:
+* **Methods:**
   * Shake(`CameraShakeData` shakeData)
 
 # CameraShakeData
-Type: ScriptableObject
-Asset creation menu: Create/Gruel/CameraShakeData
-
-CameraShakeData is a scriptable object for storing data related to how a camera shake should behave.
+**Type:** `ScriptableObject`  
+**Asset creation menu:** Create/Gruel/CameraShakeData  
+**Description:** This is a scriptable object for storing data related to how a camera shake should behave.  
 
 When calling the CameraShake trait's `Shake` method, a `CameraShakeData` asset must be passed in.
 
 ![CameraShakeData inspector screenshot](0.1/images/camera/camerashakedata_inspector.png)
 
-## Settings:
+## **Settings**:
 * Strength  
   This is the maximum radius that can be applied as an offset to the camera.
 * DecreaseFactor  

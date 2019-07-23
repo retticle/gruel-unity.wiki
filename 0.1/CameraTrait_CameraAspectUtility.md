@@ -1,11 +1,10 @@
-Type: Component  
+**Type:** `Component`  
+**Description:** This camera trait allows different aspect ratios to be enforced through letterboxing and pillarboxing.
 
 ![CameraAspectUtility inspector screenshot](0.1/images/camera/cameratrait_cameraaspectutility_inspector.png)
 
-This camera trait allows enforcing different aspect ratios.
-
 # API
-* Properties:
+* **Properties:**
   * `UnityEngine.Camera` Camera
   * `bool` Letterbox
   * `bool` Pillarbox
