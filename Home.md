@@ -51,8 +51,12 @@ The `CameraController` component has a simple trait system that allows easily ac
 * [CameraShake](CameraTrait_CameraShake)
 * [CameraTracker](CameraTrait_CameraTracker)
 
-## **CoroutineSystem**
-_To be written._
+## **CoroutineRunner**
+**Documentation:** [Link](CoroutineRunner)  
+
+**Features:**
+* Start coroutines from anywhere, even classes that don't inherit from `MonoBehaviour`.
+* Offers a coroutine wrapper called `ManagedCoroutine` that offers some convenience properties / methods.
 
 ## **Flipbook**
 **Documentation:** [Link](Flipbook)  

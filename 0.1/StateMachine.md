@@ -25,7 +25,10 @@ The current state can by changed by using StateMachine's `State` property. Simpl
 _stateMachine.State = (int)EState.MyState;
 ```
 
-## **StateMachine API**
+## **API**
+* **Constructors:**
+	* StateMachine(`string` stateMachineName)
+
 * **Properties:**
 	* `int` State
 	* `int` PreviousState
