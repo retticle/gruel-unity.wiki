@@ -1,7 +1,7 @@
 **Type:** `Component`  
 **Description:** This component has a simple trait system that allows easily accessing different camera traits to add / change camera behaviours like letterboxing or applying things like camera shake.
 
-![CameraController inspector screenshot](0.1/images/camera/cameracontroller_inspector.png)
+![CameraController inspector screenshot](/images/camera/cameracontroller_inspector.png)
 
 # API
 * **Properties:**

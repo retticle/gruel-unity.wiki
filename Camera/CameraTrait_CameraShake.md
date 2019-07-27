@@ -3,7 +3,7 @@
 
 CameraShake works by randomly generating an AnimationCurve based on the settings in the `CameraShakeData` passed in. Information for what each setting does can be found in the CameraShakeData section.
 
-![CameraShake inspector screenshot](0.1/images/camera/cameratrait_camerashake_inspector.png)
+![CameraShake inspector screenshot](/images/camera/cameratrait_camerashake_inspector.png)
 
 # API
 * **Methods:**
@@ -16,7 +16,7 @@ CameraShake works by randomly generating an AnimationCurve based on the settings
 
 When calling the CameraShake trait's `Shake` method, a `CameraShakeData` asset must be passed in.
 
-![CameraShakeData inspector screenshot](0.1/images/camera/camerashakedata_inspector.png)
+![CameraShakeData inspector screenshot](/images/camera/camerashakedata_inspector.png)
 
 ## **Settings**:
 * Strength  

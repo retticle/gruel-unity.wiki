@@ -50,7 +50,7 @@ The AudioController system must be manually initialized by calling it's `Init()`
   * PlayMusic(`MusicData` musicData)
   * StopMusic()
 
-![AudioController inspector screenshot](0.1/images/audio/audio_audiocontroller_inspector.png)
+![AudioController inspector screenshot](/images/audio/audio_audiocontroller_inspector.png)
 
 # SfxData
 **Type:** `ScriptableObject`  
@@ -59,7 +59,7 @@ The AudioController system must be manually initialized by calling it's `Init()`
 
 When telling the AudioController to play a sound effect, an SfxData file must be passed in.
 
-![SfxData inspector screenshot](0.1/images/audio/audio_sfxdata_inspector.png)
+![SfxData inspector screenshot](/images/audio/audio_sfxdata_inspector.png)
 
 # MusicData
 **Type:** `ScriptableObject`  
@@ -68,4 +68,4 @@ When telling the AudioController to play a sound effect, an SfxData file must be
 
 When telling the AudioController to play a sound effect, a MusicData file must be passed in.
 
-![MusicData inspector screenshot](0.1/images/audio/audio_musicdata_inspector.png)
+![MusicData inspector screenshot](/images/audio/audio_musicdata_inspector.png)

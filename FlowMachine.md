@@ -29,7 +29,7 @@ private void Awake() {
 }
 ```
 
-![Serialized array of flows inspector screenshot](0.1/images/flowmachine/flowmachine_serializedflows_inspector.png)
+![Serialized array of flows inspector screenshot](/images/flowmachine/flowmachine_serializedflows_inspector.png)
 
 ## **Starting the FlowMachine**
 When ready, the flow can be started using the `StartFlow` method.

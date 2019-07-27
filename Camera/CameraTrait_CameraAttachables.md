@@ -1,7 +1,7 @@
 **Type:** `Component`  
 **Description:** This camera trait provides a simple API to easily attach other GameObjects to the camera.
 
-![CameraAttachables inspector screenshot](0.1/images/camera/cameratrait_cameraattachables_inspector.png)
+![CameraAttachables inspector screenshot](/images/camera/cameratrait_cameraattachables_inspector.png)
 
 # API
 * **Methods:**

@@ -24,6 +24,7 @@ For now Gruel's development and versioning is based around what I need for my cu
 * `PATCH` releases should always be safe.
 
 # What does Gruel contain?
+## **Index:**
 * [Actor](#actor)
 * [Audio](#audio)
 * [Camera](#camera)

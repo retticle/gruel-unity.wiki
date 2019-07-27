@@ -11,7 +11,7 @@ To use this Flipbook player:
 1. Attach it and a `SpriteRenderer` component to a GameObject.
 2. Add a reference to the `SpriteRenderer` component to `SpriteFlipbook`'s "SpriteRenderer" serialized field.
 
-![SpriteFlipbook inspector screenshot](0.1/images/flipbook/flipbook_spriteflipbook_inspector.png)
+![SpriteFlipbook inspector screenshot](/images/flipbook/flipbook_spriteflipbook_inspector.png)
 
 ## **ImageFlipbook**
 **Type:** `Component`  
@@ -21,7 +21,7 @@ To use this Flipbook player:
 1. Attach it and an `Image` component to a GameObject.
 2. Add a reference to the `Image` component to `ImageFlipbook`'s "Image" serialized field.
 
-![ImageFlipbook inspector screenshot](0.1/images/flipbook/flipbook_imageflipbook_inspector.png)
+![ImageFlipbook inspector screenshot](/images/flipbook/flipbook_imageflipbook_inspector.png)
 
 # FlipbookData
 **Type:** `Abstract base class`  
@@ -36,4 +36,4 @@ There is currently only 1 type of concrete FlipbookData, `SpriteFlipbookData`.
 **Asset creation menu:** Create/Gruel/SpriteFlipbookData  
 **Description:** This is a concrete implementation of `FlipbookData`, and is specific to using `Sprites` as frames. It is the data file needed for both `SpriteFlipbook`, and `ImageFlipbook` flipbook players.
 
-![ImageFlipbook inspector screenshot](0.1/images/flipbook/flipbook_spriteflipbookdata_inspector.png)
+![ImageFlipbook inspector screenshot](/images/flipbook/flipbook_spriteflipbookdata_inspector.png)
