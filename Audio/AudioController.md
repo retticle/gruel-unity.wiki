@@ -1,12 +1,3 @@
-A simple 2D audio system that can manage both sound effects and music.
-
-Features:
-* Reusable `SfxData` and `MusicData` data files so specific settings only have to be set once per effect / song.
-* Mute SFX / Music.
-* Randomize Sfx audio / pitch within ranges.
-* Lerp Sfx volume / pitch within ranges.
-* Looping Sfx.
-
 # AudioController
 **Type:** `Component`  
 **Description:** AudioController is a singleton component that manages playing sound effects and music.  
@@ -51,21 +42,3 @@ The AudioController system must be manually initialized by calling it's `Init()`
   * StopMusic()
 
 ![AudioController inspector screenshot](/images/audio/audio_audiocontroller_inspector.png)
-
-# SfxData
-**Type:** `ScriptableObject`  
-**Asset creation menu:** Create/Gruel/SfxData  
-**Description:** SfxData is a scriptable object for storing data related to how a specific sound effect should be played. This means that you can set your settings and do tweaks in just one spot, rather than everywhere that audio clip needs to be played.
-
-When telling the AudioController to play a sound effect, an SfxData file must be passed in.
-
-![SfxData inspector screenshot](/images/audio/audio_sfxdata_inspector.png)
-
-# MusicData
-**Type:** `ScriptableObject`  
-**Asset creation menu:** Create/Gruel/MusicData    
-**Description:** MusicData is a scriptable object for storing data related to how a music file should be played.
-
-When telling the AudioController to play a sound effect, a MusicData file must be passed in.
-
-![MusicData inspector screenshot](/images/audio/audio_musicdata_inspector.png)
