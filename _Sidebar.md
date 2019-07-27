@@ -6,7 +6,21 @@
 			<li><a href="SfxData">SfxData</a></li>
 			<li><a href="MusicData">MusicData</a></li>
 		</ul>
-	<li><a href="Camera">Camera</a></li>
+	<li>
+		Camera
+		<ul>
+			<li><a href="CameraController">CameraController</a></li>
+			Camera traits
+			<ul>
+				<li><a href="CameraAspectUtility">CameraAspectUtility</a></li>
+				<li><a href="CameraAttachables">CameraAttachables</a></li>
+				<li><a href="CameraOrthographicScalar">CameraOrthographicScalar</a></li>
+				<li><a href="CameraAspectUtility">CameraPanner</a></li>
+				<li><a href="CameraAspectUtility">CameraShake</a></li>
+				<li><a href="CameraAspectUtility">CameraTracker</a></li>
+			</ul>
+		</ul>
+	</li>
 	<li>
 		CoroutineUtils
 		<ul>
