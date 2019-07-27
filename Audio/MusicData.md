@@ -1,4 +1,3 @@
-# MusicData
 **Type:** `ScriptableObject`  
 **Asset creation menu:** Create/Gruel/MusicData    
 **Description:** MusicData is a scriptable object for storing data related to how a music file should be played.
