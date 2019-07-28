@@ -28,7 +28,11 @@
 			<li><a href="CoroutineUtils#ManagedCoroutine">ManagedCoroutine</a></li>
 		</ul>
 	</li>
-	<li><a href="Flipbook">Flipbook</a></li>
+		Flipbook
+		<ul>
+			<li><a href="FlipbookPlayers">FlipbookPlayers</a></li>
+			<li><a href="FlipbookData">FlipbookData</a></li>
+		</ul>
 	<li><a href="FlowMachine">FlowMachine</a></li>
 	<li><a href="Localization">Localization</a></li>
 	<li><a href="StateMachine">StateMachine</a></li>
